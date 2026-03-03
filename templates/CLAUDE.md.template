@@ -1,0 +1,71 @@
+# [Your Project/Workspace Name]
+
+> **Architecture**: Bionic Temporal Memory System (kiki-memory)
+> - **Spatial**: Method of Loci — this file = working memory, memory/ = long-term topic storage
+> - **Temporal**: TCM — logarithmic time compression + power-law decay + dual strength dynamics
+> - **Encoding**: Surprise-weighted — CRIT/HIGH events get richer encoding and longer retention
+
+---
+
+## Consolidation Protocol (CLS Dual System)
+
+> Hippocampus (fast encoding) --> consolidation replay --> Neocortex (stable storage)
+
+### Phase 1 — Encoding (During Session)
+- Start task --> write activity stream entry `in-progress`
+- Complete task --> update to `completed/failed`
+- **Surprise markers**: Production incident/data loss = `[!CRIT]`, Architecture change/hard debug = `[!HIGH]`, Routine = no marker
+
+### Phase 2 — Consolidation (Session End)
+- Reusable knowledge --> extract to matching memory/ topic file (update `last_modified`)
+- New trap --> evaluate for MEMORY.md Top Traps list
+- Temporal adjacency: mark `[<--follows prior-event]` for causal links (TCM contiguity)
+
+### Phase 3 — Decay (Logarithmic, Not Binary)
+- **Today**: Each entry as individual record with context
+- **Yesterday**: Each entry as summary line
+- **This week (2-7d)**: Aggregated per project, one line each
+- **This month (8-30d)**: Only `[!CRIT]` and `[!HIGH]` events
+- **Older**: --> `memory/activity-log-archive.md` (compressed by month)
+
+### Phase 4 — Strength Update (Bjork SS/RS)
+- Topic files touched this session --> access_count++ (SS increases)
+- Long-untouched file re-accessed --> SS gets larger boost (FSRS desirable difficulty)
+- MEMORY.md topic index --> re-sort by retrieval strength (access_count * recency) descending
+
+### Log Entry Format
+```
+- MM-DD | project-name | description | status | [!severity] [<--follows prior-event]
+```
+
+---
+
+## Memory Palace Entrance --> memory/ Directory
+
+Read the corresponding topic file when working on a project:
+<!-- Add your topic files here after running /memory-init -->
+<!-- Example: -->
+<!-- - **my-project.md** — Brief description -->
+- **MEMORY.md** — Retrieval index / behavioral disciplines / top traps / strength tracking
+
+---
+
+## Infrastructure Quick Reference
+<!-- Optional: Add your server/service info here -->
+<!-- | Target | SSH | Docker Path | -->
+<!-- |--------|-----|-------------| -->
+
+---
+
+## Activity Stream (Logarithmic Temporal Compression)
+
+### Today (MM-DD)
+<!-- New log entries go here. Run Phase 3 compression at start of each day. -->
+
+### Yesterday (MM-DD)
+
+### This Week (MM-DD ~ MM-DD)
+
+### This Month Earlier ([!CRIT/HIGH] only)
+
+> Older --> `memory/activity-log-archive.md`

@@ -1,0 +1,41 @@
+# [Project Name] — [One-Line Description]
+
+> **Temporal** | Created: MM-DD | Last modified: MM-DD | Accesses: 1 | SS: LOW
+> [Brief scope statement: what this file covers and when to read it.]
+
+## Architecture
+
+<!-- Tech stack, deployment target, key design decisions -->
+<!-- Example: -->
+<!-- - **Stack**: Next.js 15 + Drizzle ORM + PostgreSQL -->
+<!-- - **Deploy**: Docker on server-name:port -->
+<!-- - **Key decisions**: SSR for SEO, Drizzle over Prisma for type safety -->
+
+## Key Knowledge [Severity markers where appropriate]
+
+<!-- Domain knowledge, formulas, business rules that Claude needs to recall -->
+<!-- Example: -->
+<!-- - **Revenue formula**: (item_price - fees - shipping) / 1.19 for VAT-inclusive pricing -->
+<!-- - **[!CRIT]** API returns duplicate rows — always deduplicate before aggregation -->
+
+## Feature / Module Map
+
+<!-- What the project contains, organized logically -->
+<!-- Example: -->
+<!-- - **Auth**: JWT + refresh tokens, middleware in /src/middleware/auth.ts -->
+<!-- - **Dashboard**: /src/pages/dashboard/, Chart.js for visualization -->
+
+## Pitfalls and Traps
+
+<!-- Hard-won debugging lessons specific to THIS project -->
+<!-- Format: - Description [date discovered, stability] -->
+<!-- Example: -->
+<!-- - Docker env file treats quoted values as literal strings [02-24, STABLE] -->
+
+## Version History (Brief)
+
+<!-- Compressed timeline of major versions/milestones -->
+<!-- Example: -->
+<!-- - v1.0.0 (02-24): Initial deployment -->
+<!-- - v1.1.0 (02-26): Added i18n (8 languages) -->
+<!-- - v1.2.0 (02-27): Payment tracking + move-out workflow -->

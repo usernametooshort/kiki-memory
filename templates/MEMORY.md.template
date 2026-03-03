@@ -1,0 +1,49 @@
+# Memory Palace — Temporal Retrieval Index
+
+> Route map of the memory palace, sorted by **retrieval strength** (access_count * recency) descending.
+> Architecture: Hippocampal Index (spatial) + TCM Temporal Context (temporal) + Bjork Dual Strength (SS/RS)
+
+## Topic File Index (by retrieval strength descending)
+
+| File | Content | Last Modified | Accesses | SS |
+|------|---------|:------------:|:--------:|:--:|
+<!-- Add topic files as you create them -->
+<!-- | [project.md](project.md) | Brief description | MM-DD | 1 | LOW | -->
+
+> **Retrieval rule**: When working on a project, read its topic file. Files with SS=LOW that are re-accessed after a long gap receive a larger SS boost (FSRS desirable difficulty).
+
+## Behavioral Disciplines [SS=VERY HIGH, always enforce]
+
+<!-- Hard-won lessons that should be followed in every session. -->
+<!-- Format: -->
+<!--
+### Rule Name [date discovered, stability]
+**Rule statement in bold.** Do not violate.
+- Lesson: What happened that taught this rule
+-->
+
+## Cross-Project Trap List (Top 10) [by severity, with temporal provenance]
+
+<!-- Ranked list of the most dangerous traps across all projects. -->
+<!-- Format: -->
+<!-- 1. **[CRIT]** Description `[date discovered, status]` -->topic-file.md -->
+<!-- 2. **[HIGH]** Description `[date discovered, status]` -->topic-file.md -->
+
+## Temporal Adjacency Graph (TCM Contiguity)
+
+```
+<!-- Project causal chains showing how events connect across time -->
+<!-- ProjectName timeline: -->
+<!--   MM-DD event1 --> MM-DD event2 --> MM-DD event3 -->
+```
+
+## Quick Reference Tables
+
+<!-- Optional: ports, domains, API keys (be careful with secrets!), deployment hosts -->
+<!-- | Port | Service | Host | Status | -->
+<!-- |------|---------|------|--------| -->
+
+## Active Blockers [with timestamps for age tracking]
+
+<!-- Track unresolved issues so they don't get forgotten across sessions -->
+<!-- - **Blocker name**: Description `[since MM-DD, N days]` -->
